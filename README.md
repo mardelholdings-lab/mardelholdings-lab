@@ -26,6 +26,21 @@ The senior-pattern pack — **23/23 tests passing**:
 
 Combined portfolio: 6 production-style contracts, **47/47 tests passing** across both packs.
 
+### [Flash Loan Arbitrage Bot](https://github.com/mardelholdings-lab/flash-loan-arbitrage-bot)
+Flash-loan arbitrage end to end — **8/8 tests passing**: borrow the money token,
+buy the asset on the cheap DEX, sell on the expensive DEX, repay loan + fee,
+keep the spread (test trade: 1,000 borrowed → exactly 95 profit; unprofitable
+spreads revert with zero loss). Includes the off-chain searcher bot that scans
+prices and only triggers when the spread clears fee + buffer.
+
+### [Flash Loan AI App](https://github.com/mardelholdings-lab/flash-loan-ai-app)
+The same strategy rebuilt to be run by an AI agent — **10/10 tests passing** —
+with the guardrails enforced on-chain: the agent can trade but can never
+withdraw, raise its loan cap, or beat the kill switch; max loan, token
+allowlist, and profit floor are contract rules, not agent promises.
+
+**Portfolio total: 4 public repos, 65/65 tests passing.**
+
 ## Skills in progress / in use
 Solidity · EVM · ERC-20 / BEP-20 · Foundry / Remix · Smart contract testing ·
 Security fundamentals (access control, reentrancy, checks-effects-interactions) ·

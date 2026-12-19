@@ -17,6 +17,15 @@ Production-style templates in Solidity ^0.8.20 — self-contained, compile-verif
 
 Deploys unchanged on Ethereum, BNB Smart Chain, Avalanche C-Chain, Base, and Polygon.
 
+### [Solidity Contract Pack 02](https://github.com/mardelholdings-lab/solidity-contract-pack-02)
+The senior-pattern pack — **23/23 tests passing**:
+
+- **StakingVault** — Synthetix-style staking, reward-per-token accumulator, owner-funded reward periods
+- **TokenVesting** — cliff + linear vesting, revocable with the vested amount frozen for the beneficiary
+- **MultiSigWallet** — M-of-N multisig (tested 2-of-3): submit / confirm / revoke / execute
+
+Combined portfolio: 6 production-style contracts, **47/47 tests passing** across both packs.
+
 ## Skills in progress / in use
 Solidity · EVM · ERC-20 / BEP-20 · Foundry / Remix · Smart contract testing ·
 Security fundamentals (access control, reentrancy, checks-effects-interactions) ·

@@ -5,6 +5,18 @@ Two lanes, one standard: real, working, tested code — public for anyone to jud
 **In crypto since 2017. Building with AI daily since 2023.**
 Computer Science studies, Coppin State University. Prompt Engineering certificate, Vanderbilt (Nov 2024).
 
+## Flagship — Sovereign Agent Stack
+
+### [Sovereign Agent Stack](https://github.com/mardelholdings-lab/sovereign-agent-stack)
+An AI agent operating system wired to a guardrailed on-chain agent wallet:
+the model proposes, a policy gate disposes — **AUTO** for free, internal,
+reversible work; **APPROVAL** for spend, public, or credential actions, which
+pause for a human tap; **DENY** for banned actions, which never execute.
+The same rules are enforced again in the Solidity wallet contract, so the
+agent cannot beat the rails even if the software layer is bypassed.
+**59/59 tests passing**, with a recorded end-to-end demo run. Local Ganache
+prototype — unaudited, no mainnet deployment, no real funds.
+
 ## AI / ML — the operator lane
 
 I don't study AI from the sidelines — I run a multi-agent AI operation every day:
